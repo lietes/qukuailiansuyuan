@@ -1,0 +1,14 @@
+# 依赖与构建产物
+node_modules/
+frontend/dist/
+.screenshots/
+*.log
+
+# 本机运行时生成：签名私钥、公钥白名单和本地区块链账本
+data/backend-keys.json
+contracts/keys/gongyaoBaimingdan.json
+contracts/data/chain-*.json
+
+# 本地环境变量
+.env
+.env.*
